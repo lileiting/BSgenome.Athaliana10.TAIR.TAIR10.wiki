@@ -26,6 +26,12 @@ The following is an example of seed file (See also: <https://github.com/deshpan4
     seqs_srcdir: C:/Users/Documents/R/win-library/3.3/BSgenome/extdata
     seqfile_name: athalianaTAIR10.2bit
 
+In R, run the following commands:
+
+    setwd("/path/to/seed/file")
+    library(BSgenome)
+    forgeBSgenomeDataPkg(BSgenome.Athaliana.TAIR.TAIR10-seed)
+
 Then build the package like using the command `R CMD build`:
 
     R CMD build BSgenome.Athaliana10.TAIR.TAIR10
@@ -37,4 +43,3 @@ This will generate a R package file named `BSgenome.Athaliana10.TAIR.TAIR10_1.4.
 As the package has been uploaded to GitHub, it can also be installed using `devtools`:
 
     > devtools::install_github("lileiting/BSgenome.Athaliana10.TAIR.TAIR10")
-
